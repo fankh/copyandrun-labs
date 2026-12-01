@@ -127,7 +127,7 @@
 | [`printnightmare-spooler-point-and-print-check`](printnightmare-spooler-point-and-print-check/) | [PrintNightmare 점검: Print Spooler와 Point and Print 정책 확인](https://copyandrun.com/blog/printnightmare-spooler-point-and-print-check/) |
 | [`prometheus-alert-rules-promtool-test`](prometheus-alert-rules-promtool-test/) | [Prometheus 알림 규칙 promtool 단위 시험](https://copyandrun.com/blog/prometheus-alert-rules-promtool-test/) |
 | [`prompt-injection-embedding-detector`](prompt-injection-embedding-detector/) | [임베딩 유사도로 프롬프트 인젝션 문장을 걸러 보기](https://copyandrun.com/blog/prompt-injection-embedding-detector/) |
-| [`pwnkit-pkexec-patched-version-check`](pwnkit-pkexec-patched-version-check/) | [PwnKit 점검: pkexec 버전이 0.105여도 패치됐는지 변경 이력으로 확인하기](https://copyandrun.com/blog/pwnkit-pkexec-patched-version-check/) |
+| [`pwnkit-pkexec-patched-version-check`](pwnkit-pkexec-patched-version-check/) | [PwnKit, sudo CVE-2021-3156 점검: 같은 버전 표시에서 패치 여부 가리기](https://copyandrun.com/blog/pwnkit-pkexec-patched-version-check/) |
 | [`python-password-hash-and-secrets`](python-password-hash-and-secrets/) | [파이썬 비밀번호 해시와 하드코딩된 시크릿 정리하기](https://copyandrun.com/blog/python-password-hash-and-secrets/) |
 | [`rag-poisoning-indirect-injection`](rag-poisoning-indirect-injection/) | [RAG 포이즈닝과 간접 프롬프트 인젝션을 로컬에서 재현하기](https://copyandrun.com/blog/rag-poisoning-indirect-injection/) |
 | [`redis-acl-users-commands`](redis-acl-users-commands/) | [Redis ACL로 사용자별 명령과 키 제한하기](https://copyandrun.com/blog/redis-acl-users-commands/) |
@@ -146,7 +146,6 @@
 | [`ssh-server-hardening-ubuntu-sshd-config`](ssh-server-hardening-ubuntu-sshd-config/) | [Ubuntu SSH 서버 설정 점검: sshd -T로 유효 설정을 확인하고 암호 로그인을 끄는 방법](https://copyandrun.com/blog/ssh-server-hardening-ubuntu-sshd-config/) |
 | [`ssrf-url-fetch-allowlist-flask`](ssrf-url-fetch-allowlist-flask/) | [SSRF 막기: URL 미리보기 기능에서 내부 주소 접근 차단](https://copyandrun.com/blog/ssrf-url-fetch-allowlist-flask/) |
 | [`strings-floss-obfuscated-strings`](strings-floss-obfuscated-strings/) | [strings와 FLOSS로 문자열 꺼내기: 평문, 인코딩, 실행 중에 조립하는 문자열](https://copyandrun.com/blog/strings-floss-obfuscated-strings/) |
-| [`sudo-baron-samedit-patched-version-check`](sudo-baron-samedit-patched-version-check/) | [sudo CVE-2021-3156 점검: 버전 1.8.31이어도 패치됐는지 변경 이력으로 확인하기](https://copyandrun.com/blog/sudo-baron-samedit-patched-version-check/) |
 | [`sudoers-audit-nopasswd-wildcard`](sudoers-audit-nopasswd-wildcard/) | [sudoers 점검: NOPASSWD, 와일드카드, 셸 탈출 규칙 찾아 고치기](https://copyandrun.com/blog/sudoers-audit-nopasswd-wildcard/) |
 | [`suricata-pcap-replay-alerts`](suricata-pcap-replay-alerts/) | [Suricata로 pcap 파일 재생해 보기: 사용자 규칙과 alert 개수 게이트](https://copyandrun.com/blog/suricata-pcap-replay-alerts/) |
 | [`syft-sbom-container-image`](syft-sbom-container-image/) | [Syft로 컨테이너 이미지의 SBOM 만들기: 패키지 목록을 파일로 남기는 법](https://copyandrun.com/blog/syft-sbom-container-image/) |

@@ -1,6 +1,6 @@
-# PwnKit 점검: pkexec 버전이 0.105여도 패치됐는지 변경 이력으로 확인하기
+# PwnKit, sudo CVE-2021-3156 점검: 같은 버전 표시에서 패치 여부 가리기
 
-CVE-2021-4034(PwnKit)는 polkit 0.121 미만이 영향 범위지만, 배포판은 0.105 표기를 유지한 채 수정을 되돌려 반영합니다. 우분투 20.04 컨테이너에서 pkexec 표시 버전, 패키지 버전, SUID 비트, 변경 이력을 한 번에 확인하는 스크립트를 만듭니다.
+pkexec 0.105와 sudo 1.8.31은 표시 버전이 같아도 패치된 것과 안 된 것이 있습니다. 우분투 20.04의 패치 전 패키지와 현재 패키지를 각각 설치해, 패키지 버전과 변경 이력으로 CVE-2021-4034와 CVE-2021-3156 패치 여부를 가려냅니다.
 
 ## 링크
 
@@ -15,6 +15,9 @@ CVE-2021-4034(PwnKit)는 polkit 0.121 미만이 영향 범위지만, 배포판�
 | --- | --- | --- |
 | `pwnkit-check.sh` | <a href="https://fankh.github.io/copyandrun-labs/pwnkit-pkexec-patched-version-check/pwnkit-check.sh" download>내려받기</a> | [보기](https://github.com/fankh/copyandrun-labs/blob/main/pwnkit-pkexec-patched-version-check/pwnkit-check.sh) |
 | `pwnkit-lab.sh` | <a href="https://fankh.github.io/copyandrun-labs/pwnkit-pkexec-patched-version-check/pwnkit-lab.sh" download>내려받기</a> | [보기](https://github.com/fankh/copyandrun-labs/blob/main/pwnkit-pkexec-patched-version-check/pwnkit-lab.sh) |
+| `sudo-check.sh` | <a href="https://fankh.github.io/copyandrun-labs/pwnkit-pkexec-patched-version-check/sudo-check.sh" download>내려받기</a> | [보기](https://github.com/fankh/copyandrun-labs/blob/main/pwnkit-pkexec-patched-version-check/sudo-check.sh) |
+| `sudo-lab.sh` | <a href="https://fankh.github.io/copyandrun-labs/pwnkit-pkexec-patched-version-check/sudo-lab.sh" download>내려받기</a> | [보기](https://github.com/fankh/copyandrun-labs/blob/main/pwnkit-pkexec-patched-version-check/sudo-lab.sh) |
+| `unpatched-lab.sh` | <a href="https://fankh.github.io/copyandrun-labs/pwnkit-pkexec-patched-version-check/unpatched-lab.sh" download>내려받기</a> | [보기](https://github.com/fankh/copyandrun-labs/blob/main/pwnkit-pkexec-patched-version-check/unpatched-lab.sh) |
 
 ## 사용 방법
 

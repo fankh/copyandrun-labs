@@ -1,6 +1,6 @@
 # Dirty Pipe 점검: 커널 버전이 CVE-2022-0847 영향 범위인지 확인하기
 
-Dirty Pipe(CVE-2022-0847)는 커널 5.8부터 5.10.102, 5.15.25, 5.16.11 이전 구간이 영향 범위입니다. 커널 버전을 NVD 범위와 비교하는 스크립트를 만들고, 경계값에서 판정이 바뀌는 것을 확인합니다. 컨테이너는 호스트 커널을 쓰는 점도 함께 짚습니다.
+Dirty Pipe(CVE-2022-0847)는 상류 커널 5.8부터 영향을 받고 5.10.102, 5.15.25, 5.16.11에서 수정됐습니다. 5.11부터 5.14까지도 영향 범위로 판정하고, Ubuntu와 Debian 커널은 패키지 버전으로 확인하는 스크립트를 실행합니다.
 
 ## 링크
 
@@ -15,6 +15,7 @@ Dirty Pipe(CVE-2022-0847)는 커널 5.8부터 5.10.102, 5.15.25, 5.16.11 이전 
 | --- | --- | --- |
 | `dirtypipe-check.sh` | <a href="https://fankh.github.io/copyandrun-labs/dirty-pipe-kernel-version-range-check/dirtypipe-check.sh" download>내려받기</a> | [보기](https://github.com/fankh/copyandrun-labs/blob/main/dirty-pipe-kernel-version-range-check/dirtypipe-check.sh) |
 | `dirtypipe-lab.sh` | <a href="https://fankh.github.io/copyandrun-labs/dirty-pipe-kernel-version-range-check/dirtypipe-lab.sh" download>내려받기</a> | [보기](https://github.com/fankh/copyandrun-labs/blob/main/dirty-pipe-kernel-version-range-check/dirtypipe-lab.sh) |
+| `dirtypipe-pkg-check.sh` | <a href="https://fankh.github.io/copyandrun-labs/dirty-pipe-kernel-version-range-check/dirtypipe-pkg-check.sh" download>내려받기</a> | [보기](https://github.com/fankh/copyandrun-labs/blob/main/dirty-pipe-kernel-version-range-check/dirtypipe-pkg-check.sh) |
 
 ## 사용 방법
 
