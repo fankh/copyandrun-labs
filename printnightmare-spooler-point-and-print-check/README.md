@@ -1,6 +1,6 @@
 # PrintNightmare 점검: Print Spooler와 Point and Print 정책 확인
 
-PrintNightmare(CVE-2021-34527)는 업데이트 외에 Point and Print 레지스트리 값 두 개가 0이거나 정의되지 않아야 안전합니다. Print Spooler 서비스 상태와 이 값을 읽기 전용으로 확인하는 PowerShell 스크립트를 만들고, 판정 함수를 시험 값으로 확인합니다.
+PrintNightmare(CVE-2021-34527) 점검에서는 보안 업데이트와 함께 드라이버 설치 제한(RestrictDriverInstallationToAdministrators)과 Point and Print 값 두 개를 확인해야 합니다. Windows 빌드, 최근 업데이트, Print Spooler 상태와 세 정책 값을 읽기 전용으로 확인하는 PowerShell 스크립트를 실행합니다.
 
 ## 링크
 
