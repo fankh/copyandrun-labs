@@ -1,12 +1,25 @@
 import os
+import secrets
 from html import escape
 from string import Template
 
-from flask import Flask, request
+from flask import Flask, abort, request
 
 from agent import secure_read, secure_write, vuln_read, vuln_write
 
 app = Flask(__name__)
+app.config["MAX_CONTENT_LENGTH"] = 4096
+
+PORT = 5400
+# 취약 도구를 화면에 올리므로 실습 서버 자체는 세 가지로 지킨다.
+# 1) 도구 호출은 POST 와 서버를 띄울 때마다 새로 만드는 토큰으로만 받는다.
+#    다른 웹페이지가 이 주소로 요청을 보내도 토큰을 모르면 거부된다.
+# 2) Host 헤더가 127.0.0.1 이나 localhost 가 아니면 거부한다 (DNS 리바인딩 차단).
+# 3) 두 도구 모두 workspace 폴더 밖 경로는 받지 않는다. 취약 도구가 뚫리는 모습은
+#    workspace 안의 allowed, forbidden 사이에서만 보여 준다.
+TOKEN = secrets.token_urlsafe(16)
+LAB = os.path.realpath("workspace")
+HOSTS = {f"127.0.0.1:{PORT}", f"localhost:{PORT}"}
 
 PAGE = Template("""<!doctype html>
 <html lang="ko"><meta charset="utf-8">
@@ -30,7 +43,8 @@ pre{margin:0;white-space:pre-wrap;word-break:break-all;background:#101418;color:
 </style>
 <header>에이전트 파일 도구 비교 (취약 도구와 보안 도구)</header>
 <main>
-<form method="get">
+<form method="post">
+<input type="hidden" name="token" value="${token}">
 <label>동작<select name="op"><option value="read"${r}>읽기</option><option value="write"${w}>쓰기</option></select></label>
 <label>경로<input name="path" value="${path}"></label>
 <label>쓸 내용<input name="content" value="${content}"></label>
@@ -50,18 +64,34 @@ def tree():
     return "\n".join(lines)
 
 
-@app.get("/")
+def in_lab(path):
+    real = os.path.realpath(path)
+    return real.startswith(LAB + os.sep)
+
+
+@app.before_request
+def only_local():
+    if request.host not in HOSTS:
+        abort(403)
+
+
+@app.route("/", methods=["GET", "POST"])
 def index():
-    op = request.args.get("op", "read")
-    path = request.args.get("path", "workspace/allowed/readme.txt")
-    content = request.args.get("content", "정상 출력")
+    form = request.form if request.method == "POST" else {}
+    op = form.get("op", "read")
+    path = form.get("path", "workspace/allowed/readme.txt")
+    content = form.get("content", "정상 출력")
     result = ""
-    if "path" in request.args:
-        if op == "read":
+    if request.method == "POST":
+        if not secrets.compare_digest(form.get("token", ""), TOKEN):
+            abort(403)
+        if not in_lab(path):
+            v = s = "[실습 서버 거부] workspace 폴더 밖 경로는 이 화면에서 받지 않습니다"
+        elif op == "read":
             v, s = vuln_read(path), secure_read(path)
         else:
             v, s = vuln_write(path, content), secure_write(path, content)
-        cls = " block" if s.startswith("[차단]") else ""
+        cls = " block" if s.startswith("[") else ""
         result = (
             '<div class="cols">'
             f'<div class="box vuln"><h2>취약 도구</h2><pre>{escape(v)}</pre></div>'
@@ -69,6 +99,7 @@ def index():
             "</div>"
         )
     return PAGE.substitute(
+        token=TOKEN,
         r=" selected" if op == "read" else "",
         w=" selected" if op == "write" else "",
         path=escape(path, quote=True),
@@ -79,4 +110,4 @@ def index():
 
 
 if __name__ == "__main__":
-    app.run(host="127.0.0.1", port=5400)
+    app.run(host="127.0.0.1", port=PORT)
