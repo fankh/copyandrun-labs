@@ -17,7 +17,6 @@
 | [`aide-file-integrity-baseline`](aide-file-integrity-baseline/) | [AIDE로 파일 무결성 기준선 만들고 변경 감지하기: 수정, 권한, 삭제, 추가와 기준선 바꿔치기](https://copyandrun.com/blog/aide-file-integrity-baseline/) |
 | [`apache-axis1-cve-2026-90436-check`](apache-axis1-cve-2026-90436-check/) | [CVE-2026-90436 점검: 서버에서 Apache Axis 1.x jar 찾기와 조치](https://copyandrun.com/blog/apache-axis1-cve-2026-90436-check/) |
 | [`apache-httpd-mod-http2-cve-2026-119618-check`](apache-httpd-mod-http2-cve-2026-119618-check/) | [CVE-2026-119618 점검: Apache 2.4.55~2.4.70의 HTTP/2 사용 여부 확인](https://copyandrun.com/blog/apache-httpd-mod-http2-cve-2026-119618-check/) |
-| [`api-bola-object-level-authz-test`](api-bola-object-level-authz-test/) | [API BOLA 점검: 로그인한 사용자가 남의 주문 번호로 조회되는지 직접 시험하기](https://copyandrun.com/blog/api-bola-object-level-authz-test/) |
 | [`api-excessive-data-exposure-response-filter`](api-excessive-data-exposure-response-filter/) | [API 과다 응답 걸러 내기: FastAPI response_model과 응답 필드 점검 게이트](https://copyandrun.com/blog/api-excessive-data-exposure-response-filter/) |
 | [`api-mass-assignment-pydantic-allowlist`](api-mass-assignment-pydantic-allowlist/) | [API 대량 할당 막기: FastAPI Pydantic extra=forbid](https://copyandrun.com/blog/api-mass-assignment-pydantic-allowlist/) |
 | [`attack-navigator-sigma-coverage-map`](attack-navigator-sigma-coverage-map/) | [ATT&CK Navigator로 Sigma 탐지 규칙 범위 그리기](https://copyandrun.com/blog/attack-navigator-sigma-coverage-map/) |
@@ -30,10 +29,7 @@
 | [`dirty-pipe-kernel-version-range-check`](dirty-pipe-kernel-version-range-check/) | [Dirty Pipe 점검: 커널 버전이 CVE-2022-0847 영향 범위인지 확인하기](https://copyandrun.com/blog/dirty-pipe-kernel-version-range-check/) |
 | [`dmarc-aggregate-report-xml-parse`](dmarc-aggregate-report-xml-parse/) | [DMARC 집계 보고서 읽기: rua XML을 파이썬으로 파싱해 SPF, DKIM 보기](https://copyandrun.com/blog/dmarc-aggregate-report-xml-parse/) |
 | [`dockle-image-best-practice-check`](dockle-image-best-practice-check/) | [Dockle로 만들어진 컨테이너 이미지 점검하기: 비밀 노출, root 실행, 종료 코드 기준까지](https://copyandrun.com/blog/dockle-image-best-practice-check/) |
-| [`elasticsearch-install-apt`](elasticsearch-install-apt/) | [Ubuntu에서 Elasticsearch 설치하고 기동하기](https://copyandrun.com/blog/elasticsearch-install-apt/) |
-| [`elk-install-failures`](elk-install-failures/) | [ELK 설치가 실패하는 흔한 원인 세 가지와 해결](https://copyandrun.com/blog/elk-install-failures/) |
-| [`elk-lab-server-docker`](elk-lab-server-docker/) | [Docker로 ELK 실습 서버 준비하기](https://copyandrun.com/blog/elk-lab-server-docker/) |
-| [`elk-snapshot-backup`](elk-snapshot-backup/) | [ELK 스냅샷과 이미지로 백업하고 복구하기](https://copyandrun.com/blog/elk-snapshot-backup/) |
+| [`elasticsearch-install-apt`](elasticsearch-install-apt/) | [Ubuntu Elasticsearch 설치: Kibana 연결, 설치 오류 해결, 스냅샷 백업까지](https://copyandrun.com/blog/elasticsearch-install-apt/) |
 | [`entropy-upx-packed-detect`](entropy-upx-packed-detect/) | [엔트로피와 섹션 이름으로 패킹된 파일 가려내기: UPX 전후 비교](https://copyandrun.com/blog/entropy-upx-packed-detect/) |
 | [`evidence-hash-chain-of-custody-record`](evidence-hash-chain-of-custody-record/) | [증거 파일 해시와 보관 기록(chain of custody) 만들기](https://copyandrun.com/blog/evidence-hash-chain-of-custody-record/) |
 | [`fail2ban-sshd-ban-test`](fail2ban-sshd-ban-test/) | [fail2ban SSH 무차별 대입 차단: 3번 실패 차단과 40초 뒤 해제 확인](https://copyandrun.com/blog/fail2ban-sshd-ban-test/) |
@@ -54,9 +50,9 @@
 | [`hermes-agent-local-ollama`](hermes-agent-local-ollama/) | [로컬 Ollama 모델을 Hermes Agent에 연결하기](https://copyandrun.com/blog/hermes-agent-local-ollama/) |
 | [`hermes-agent-mcp-filesystem`](hermes-agent-mcp-filesystem/) | [Hermes Agent에 MCP filesystem 서버를 붙이고 접근 범위 제한하기](https://copyandrun.com/blog/hermes-agent-mcp-filesystem/) |
 | [`hermes-agent-skills-and-memory`](hermes-agent-skills-and-memory/) | [Hermes Agent의 스킬과 메모리, 저장되는 정보 확인하기](https://copyandrun.com/blog/hermes-agent-skills-and-memory/) |
-| [`hibp-k-anonymity-password-breach-check`](hibp-k-anonymity-password-breach-check/) | [Pwned Passwords 확인: Have I Been Pwned k-익명성 API 조회](https://copyandrun.com/blog/hibp-k-anonymity-password-breach-check/) |
+| [`hibp-k-anonymity-password-breach-check`](hibp-k-anonymity-password-breach-check/) | [파이썬으로 비밀번호 유출 여부 확인하기: Pwned Passwords와 k-익명성](https://copyandrun.com/blog/hibp-k-anonymity-password-breach-check/) |
 | [`home-office-network-nmap-open-services-check`](home-office-network-nmap-open-services-check/) | [우리 사무실 네트워크에 열린 서비스 점검: nmap으로 기기별 포트 표 만들고 줄이기](https://copyandrun.com/blog/home-office-network-nmap-open-services-check/) |
-| [`idor-ownership-check-flask`](idor-ownership-check-flask/) | [Flask에서 소유자 검사로 IDOR 막기](https://copyandrun.com/blog/idor-ownership-check-flask/) |
+| [`idor-ownership-check-flask`](idor-ownership-check-flask/) | [IDOR, BOLA 점검: Flask에서 소유자 검사로 남의 주문 조회 막기](https://copyandrun.com/blog/idor-ownership-check-flask/) |
 | [`isms-p-technical-checks-script-sample`](isms-p-technical-checks-script-sample/) | [ISMS-P 기술 점검 항목 일부를 스크립트로 확인해 양호, 취약, 수동확인 표 만들기](https://copyandrun.com/blog/isms-p-technical-checks-script-sample/) |
 | [`java-deserialization-objectinputfilter`](java-deserialization-objectinputfilter/) | [Java 역직렬화 위험과 ObjectInputFilter: 허용한 클래스만 읽게 제한하기](https://copyandrun.com/blog/java-deserialization-objectinputfilter/) |
 | [`java-emudhra-ca-cve-2026-91403-check`](java-emudhra-ca-cve-2026-91403-check/) | [CVE-2026-91403 점검: Java cacerts의 eMudhra 루트 인증서 확인과 삭제](https://copyandrun.com/blog/java-emudhra-ca-cve-2026-91403-check/) |
@@ -67,7 +63,6 @@
 | [`k8s-networkpolicy-default-deny-kind`](k8s-networkpolicy-default-deny-kind/) | [Kubernetes NetworkPolicy 기본 거부: kind로 허용과 차단 확인](https://copyandrun.com/blog/k8s-networkpolicy-default-deny-kind/) |
 | [`keycloak-oidc-pkce-local-login`](keycloak-oidc-pkce-local-login/) | [Keycloak 로컬 구성과 OIDC PKCE 로그인: 코드 가로채기 방어 확인](https://copyandrun.com/blog/keycloak-oidc-pkce-local-login/) |
 | [`kibana-dashboard-geoip`](kibana-dashboard-geoip/) | [Kibana 대시보드와 GeoIP 지도로 접속 현황 보기](https://copyandrun.com/blog/kibana-dashboard-geoip/) |
-| [`kibana-install-connect`](kibana-install-connect/) | [Kibana 설치하고 Elasticsearch에 연결하기](https://copyandrun.com/blog/kibana-install-connect/) |
 | [`korean-pii-regex-presidio-scan`](korean-pii-regex-presidio-scan/) | [한국어 개인정보 찾기: 정규식과 Presidio 비교, 스캔 결과와 마스킹](https://copyandrun.com/blog/korean-pii-regex-presidio-scan/) |
 | [`kubescape-pod-hardening-kind`](kubescape-pod-hardening-kind/) | [kubescape로 파드 설정 점검하고 kind에서 확인하기: 약한 파드와 단단한 파드 비교](https://copyandrun.com/blog/kubescape-pod-hardening-kind/) |
 | [`linux-auth-log-ssh-intrusion-triage`](linux-auth-log-ssh-intrusion-triage/) | [auth.log로 SSH 침입 흔적 읽기: 실패 반복, 성공 로그인, 직후 sudo를 시간순으로](https://copyandrun.com/blog/linux-auth-log-ssh-intrusion-triage/) |
@@ -103,7 +98,7 @@
 | [`ollama-parallel-requests-throughput`](ollama-parallel-requests-throughput/) | [Ollama에 동시에 질문 여러 개 보내면: 1, 2, 4, 8개 요청 처리량 재기](https://copyandrun.com/blog/ollama-parallel-requests-throughput/) |
 | [`ollama-python-api-json-streaming`](ollama-python-api-json-streaming/) | [파이썬에서 로컬 Ollama API 호출하기: 응답 받기, JSON 형식 고정, 스트리밍](https://copyandrun.com/blog/ollama-python-api-json-streaming/) |
 | [`ollama-tool-calling-python`](ollama-tool-calling-python/) | [Ollama tool calling 파이썬 구현: 도구 호출, 인자 검증, 주입 지시 막기](https://copyandrun.com/blog/ollama-tool-calling-python/) |
-| [`open-webui-ollama-connect-fix`](open-webui-ollama-connect-fix/) | [Open WebUI Ollama 연결: host.docker.internal:11434 고치기](https://copyandrun.com/blog/open-webui-ollama-connect-fix/) |
+| [`open-webui-ollama-connect-fix`](open-webui-ollama-connect-fix/) | [Open WebUI에서 Ollama 연결이 안 될 때: 모델 목록이 비어 있는 경우](https://copyandrun.com/blog/open-webui-ollama-connect-fix/) |
 | [`openapi-schemathesis-api-fuzz-test`](openapi-schemathesis-api-fuzz-test/) | [OpenAPI 명세로 API 자동 시험: Schemathesis로 500 오류 찾기](https://copyandrun.com/blog/openapi-schemathesis-api-fuzz-test/) |
 | [`openldap-acl-anonymous-vs-bound`](openldap-acl-anonymous-vs-bound/) | [OpenLDAP ACL 점검하기: 익명과 로그인 사용자가 비밀번호 해시를 읽을 수 있는지 확인](https://copyandrun.com/blog/openldap-acl-anonymous-vs-bound/) |
 | [`opensearch-ollama-ai-siem`](opensearch-ollama-ai-siem/) | [Docker로 OpenSearch와 Ollama 띄워 비용 없는 AI-SIEM 만들기](https://copyandrun.com/blog/opensearch-ollama-ai-siem/) |
@@ -133,7 +128,7 @@
 | [`redis-acl-users-commands`](redis-acl-users-commands/) | [Redis ACL로 사용자별 명령과 키 제한하기](https://copyandrun.com/blog/redis-acl-users-commands/) |
 | [`restic-encrypted-backup-restore`](restic-encrypted-backup-restore/) | [restic으로 암호화 백업 만들기: 증가분 저장, 복원 검증, 손상 감지까지](https://copyandrun.com/blog/restic-encrypted-backup-restore/) |
 | [`sca-sbom-practice`](sca-sbom-practice/) | [취약한 의존성 스캔하고 CycloneDX SBOM 만들기](https://copyandrun.com/blog/sca-sbom-practice/) |
-| [`security-headers-nginx-before-after`](security-headers-nginx-before-after/) | [nginx 보안 헤더 설정 전후 비교: add_header가 404와 일부 경로에서 빠지는 함정](https://copyandrun.com/blog/security-headers-nginx-before-after/) |
+| [`security-headers-nginx-before-after`](security-headers-nginx-before-after/) | [보안 헤더 설정 전후 비교: nginx add_header 함정과 Express helmet](https://copyandrun.com/blog/security-headers-nginx-before-after/) |
 | [`semgrep-custom-rule-python`](semgrep-custom-rule-python/) | [Semgrep으로 우리 팀 규칙 만들기: 파이썬 사용자 규칙 여섯 개와 규칙 시험](https://copyandrun.com/blog/semgrep-custom-rule-python/) |
 | [`shellshock-bash-function-env-test`](shellshock-bash-function-env-test/) | [Shellshock 점검: bash 환경 변수 함수 정의 뒤의 명령이 실행되는지 안전하게 확인하기](https://copyandrun.com/blog/shellshock-bash-function-env-test/) |
 | [`siem-log-quality-checks`](siem-log-quality-checks/) | [SIEM에 들어온 로그가 믿을 만한지 점검하기: 유실, 중복, 시간 어긋남](https://copyandrun.com/blog/siem-log-quality-checks/) |
@@ -151,7 +146,7 @@
 | [`syft-sbom-container-image`](syft-sbom-container-image/) | [Syft로 컨테이너 이미지의 SBOM 만들기: 패키지 목록을 파일로 남기는 법](https://copyandrun.com/blog/syft-sbom-container-image/) |
 | [`sysmon-process-tree-office-powershell`](sysmon-process-tree-office-powershell/) | [Sysmon 프로세스 생성 로그로 부모 자식 트리 그리기: 문서 앱이 셸을 띄우는 모양 찾기](https://copyandrun.com/blog/sysmon-process-tree-office-powershell/) |
 | [`testssl-local-tls-check`](testssl-local-tls-check/) | [testssl.sh로 내 서버의 TLS 설정 점검하기: 약한 서버와 고친 서버를 같은 기준으로 비교](https://copyandrun.com/blog/testssl-local-tls-check/) |
-| [`trivy-image-scan-gate`](trivy-image-scan-gate/) | [Trivy로 컨테이너 이미지 취약점을 스캔하고 빌드 게이트 만들기](https://copyandrun.com/blog/trivy-image-scan-gate/) |
+| [`trivy-image-scan-gate`](trivy-image-scan-gate/) | [Trivy로 Docker 이미지 취약점 스캔하기: CI 빌드 통과와 실패 비교](https://copyandrun.com/blog/trivy-image-scan-gate/) |
 | [`unquoted-service-path-check-powershell`](unquoted-service-path-check-powershell/) | [Windows 서비스 경로 따옴표 누락 점검: PowerShell로 찾기](https://copyandrun.com/blog/unquoted-service-path-check-powershell/) |
 | [`uptime-kuma-docker-monitor`](uptime-kuma-docker-monitor/) | [Uptime Kuma로 서비스 상태 감시하기: 도커 실행, 감시 대상 추가, 정상과 장애 확인](https://copyandrun.com/blog/uptime-kuma-docker-monitor/) |
 | [`urlhaus-feed-ioc-match-nginx-logs`](urlhaus-feed-ioc-match-nginx-logs/) | [URLhaus IOC 피드와 nginx 로그 대조하기](https://copyandrun.com/blog/urlhaus-feed-ioc-match-nginx-logs/) |

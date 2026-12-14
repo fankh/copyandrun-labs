@@ -1,4 +1,4 @@
-# Pwned Passwords 확인: Have I Been Pwned k-익명성 API 조회
+# 파이썬으로 비밀번호 유출 여부 확인하기: Pwned Passwords와 k-익명성
 
 Have I Been Pwned의 range API는 비밀번호도 전체 해시도 보내지 않고 SHA-1 앞 5자리만 보냅니다. 파이썬 스크립트로 해시 계산, 앞 5자리 조회, 나머지 35자리 로컬 대조, 일치 횟수 출력까지 구현하고, Add-Padding 헤더와 이 방식의 한계를 실제 응답으로 확인합니다.
 

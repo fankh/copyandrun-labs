@@ -1,6 +1,6 @@
-# Flask에서 소유자 검사로 IDOR 막기
+# IDOR, BOLA 점검: Flask에서 소유자 검사로 남의 주문 조회 막기
 
-로그인만 확인하고 주문의 주인은 확인하지 않는 Flask API가 남의 주문을 돌려주는 것을 pytest 한 건으로 확인합니다. 쿼리에 소유자 조건을 넣고 번호를 받는 엔드포인트에 같은 데코레이터를 붙인 뒤, 사용자와 역할 조합 표로 회귀 테스트를 만듭니다.
+로그인만 확인하고 주문의 주인은 확인하지 않는 Flask API가 남의 주문을 돌려주는 것을 pytest 한 건으로 확인합니다. 쿼리에 소유자 조건을 넣고 번호를 받는 엔드포인트에 같은 데코레이터를 붙인 뒤, 사용자와 역할 조합 표로 회귀 테스트를 만듭니다. Flask 없이 다른 API에서 BOLA를 빠르게 확인하는 표준 라이브러리 스크립트도 함께 다룹니다.
 
 ## 링크
 
@@ -15,6 +15,7 @@
 | --- | --- | --- |
 | `app.py` | <a href="https://fankh.github.io/copyandrun-labs/idor-ownership-check-flask/app.py" download>내려받기</a> | [보기](https://github.com/fankh/copyandrun-labs/blob/main/idor-ownership-check-flask/app.py) |
 | `base.py` | <a href="https://fankh.github.io/copyandrun-labs/idor-ownership-check-flask/base.py" download>내려받기</a> | [보기](https://github.com/fankh/copyandrun-labs/blob/main/idor-ownership-check-flask/base.py) |
+| `bola_lab.py` | <a href="https://fankh.github.io/copyandrun-labs/idor-ownership-check-flask/bola_lab.py" download>내려받기</a> | [보기](https://github.com/fankh/copyandrun-labs/blob/main/idor-ownership-check-flask/bola_lab.py) |
 | `index.html` | <a href="https://fankh.github.io/copyandrun-labs/idor-ownership-check-flask/index.html" download>내려받기</a> | [보기](https://github.com/fankh/copyandrun-labs/blob/main/idor-ownership-check-flask/index.html) |
 | `requirements.txt` | <a href="https://fankh.github.io/copyandrun-labs/idor-ownership-check-flask/requirements.txt" download>내려받기</a> | [보기](https://github.com/fankh/copyandrun-labs/blob/main/idor-ownership-check-flask/requirements.txt) |
 | `test_orders.py` | <a href="https://fankh.github.io/copyandrun-labs/idor-ownership-check-flask/test_orders.py" download>내려받기</a> | [보기](https://github.com/fankh/copyandrun-labs/blob/main/idor-ownership-check-flask/test_orders.py) |

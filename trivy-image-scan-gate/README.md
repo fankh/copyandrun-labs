@@ -1,4 +1,4 @@
-# Trivy로 컨테이너 이미지 취약점을 스캔하고 빌드 게이트 만들기
+# Trivy로 Docker 이미지 취약점 스캔하기: CI 빌드 통과와 실패 비교
 
 오래된 베이스 이미지와 고정 버전 패키지로 작은 이미지를 빌드해 Trivy로 스캔하고, 결과 표 읽는 법과 HIGH,CRITICAL 필터, --ignore-unfixed, --exit-code 1 게이트, 만료일이 있는 .trivyignore 예외를 거쳐 베이스 이미지를 올려 통과시킵니다.
 

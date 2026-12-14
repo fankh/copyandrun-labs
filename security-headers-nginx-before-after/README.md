@@ -1,6 +1,6 @@
-# nginx 보안 헤더 설정 전후 비교: add_header가 404와 일부 경로에서 빠지는 함정
+# 보안 헤더 설정 전후 비교: nginx add_header 함정과 Express helmet
 
-보안 헤더가 없는 nginx, 헤더를 server에만 둔 nginx, 올바르게 설정한 nginx를 만들어 네 경로의 응답 헤더를 스크립트로 검사합니다. 같은 설정인데 로그인과 API 경로와 404 응답에서 헤더가 빠지는 것을 확인하고, 서버 버전 노출과 쿠키 속성까지 종료 코드 게이트로 묶습니다.
+보안 헤더가 없는 nginx, 헤더를 server에만 둔 nginx, 올바르게 설정한 nginx를 만들어 네 경로의 응답 헤더를 스크립트로 검사합니다. 같은 설정인데 로그인과 API 경로와 404 응답에서 헤더가 빠지는 것을 확인하고, 서버 버전 노출과 쿠키 속성까지 종료 코드 게이트로 묶고, 앱에서 헤더를 붙이는 Express helmet 적용 전후 응답도 비교합니다.
 
 ## 링크
 
@@ -18,6 +18,7 @@
 | `hdr_audit.py` | <a href="https://fankh.github.io/copyandrun-labs/security-headers-nginx-before-after/hdr_audit.py" download>내려받기</a> | [보기](https://github.com/fankh/copyandrun-labs/blob/main/security-headers-nginx-before-after/hdr_audit.py) |
 | `headers_demo.sh` | <a href="https://fankh.github.io/copyandrun-labs/security-headers-nginx-before-after/headers_demo.sh" download>내려받기</a> | [보기](https://github.com/fankh/copyandrun-labs/blob/main/security-headers-nginx-before-after/headers_demo.sh) |
 | `naive.conf` | <a href="https://fankh.github.io/copyandrun-labs/security-headers-nginx-before-after/naive.conf" download>내려받기</a> | [보기](https://github.com/fankh/copyandrun-labs/blob/main/security-headers-nginx-before-after/naive.conf) |
+| `server.js` | <a href="https://fankh.github.io/copyandrun-labs/security-headers-nginx-before-after/server.js" download>내려받기</a> | [보기](https://github.com/fankh/copyandrun-labs/blob/main/security-headers-nginx-before-after/server.js) |
 | `snippet_headers.conf` | <a href="https://fankh.github.io/copyandrun-labs/security-headers-nginx-before-after/snippet_headers.conf" download>내려받기</a> | [보기](https://github.com/fankh/copyandrun-labs/blob/main/security-headers-nginx-before-after/snippet_headers.conf) |
 
 ## 사용 방법
